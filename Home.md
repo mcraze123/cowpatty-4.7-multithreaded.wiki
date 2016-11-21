@@ -1,5 +1,6 @@
 Welcome to the cowpatty-4.7-multithreaded wiki!<br /><br />
 
+A summary of my modifications are as follows:<br />
 I have added pthread (multithreading) support to the cowpatty v4.6 genpmk.c tool.<br />
 In the future, I will be adding pthread support to the cowpatty.c hashfile attack as well.<br />
 Changes made to Makefile:<br />
