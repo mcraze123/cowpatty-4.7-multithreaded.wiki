@@ -8,6 +8,6 @@ Changes made to Makefile:<br />
  -linking the pthread library.<br />
 I fixed some 'set but not used' compiler warnings in both genpmk.c and cowpatty.c.<br />
 I changed the %u printf modifier to %zu when printing the size_t type in both genpmk.c and cowpatty.c<br />
-I fixed a bug after the stat call where genpmk.c would exit instead of creating a new hashfile if it didn't exist already.<br /><br /><br /><br />
+I fixed a bug after the stat call where genpmk.c would exit instead of creating a new hashfile if it didn't exist already.<br /><br />
 
 Please check out my blogpost describing my work at: [My Coding Blog](http://crazesweb.blogspot.com/2016/11/pthread-support-added-for-cowpatty-46.html)<br />
